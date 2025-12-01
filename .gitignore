@@ -1,0 +1,54 @@
+# ------------------------------------
+# 1. REACT FRONTEND (client)
+# ------------------------------------
+# Dependency folder
+/client/node_modules
+
+# Build artifacts
+/client/dist
+/client/dist-ssr
+
+# Local environment and Vite configs (CRITICAL)
+# Note: The raw file names are prepended with /client/
+/client/.env
+/client/.env.local
+/client/.vercel
+/client/vercel.json
+
+# Logs
+/client/logs
+/client/*.log
+/client/npm-debug.log*
+
+# IDE / OS Files
+/client/.idea
+/client/.DS_Store
+# Exclusion for .vscode/extensions.json remains relative to the client folder
+/client/.vscode/*
+!/client/.vscode/extensions.json 
+
+# ------------------------------------
+# 2. SPRING BOOT BACKEND (server)
+# ------------------------------------
+# Build artifacts
+/server/target/
+/server/*.jar
+/server/*.war
+/server/*.class
+
+# IDE/OS files
+/server/.idea
+/server/*.iml
+/server/.project
+/server/.classpath
+
+# Maven/Gradle wrapper cache
+/server/build/
+/server/bin/
+
+# ------------------------------------
+# 3. ROOT LEVEL SECRETS & BUILD ARTIFACTS
+# ------------------------------------
+# Protect root-level .env files used for deployment
+.env
+.env.local
